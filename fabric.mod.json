@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "walkstreetheforest",
+  "version": "${version}",
+  "name": "Walks Tree the Forest",
+  "description": "Adds the elusive Walking Tree entity that roots itself, flees when watched, and roams forests and shores.",
+  "authors": [
+    "WalksTreeTheForest"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.walkstreetheforest.WalksTreeTheForestMod"
+    ],
+    "client": [
+      "com.walkstreetheforest.WalksTreeTheForestClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "conquest": "*",
+    "ardagrass": "*"
+  }
+}
